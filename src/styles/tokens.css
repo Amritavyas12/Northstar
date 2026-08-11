@@ -1,0 +1,82 @@
+/*
+  Design tokens for Practice Intelligence.
+  Consumers should reference these as var(--color-navy-900) etc,
+  or through the Tailwind color scale defined in tailwind.config.ts,
+  which points back to these same variables.
+*/
+
+:root {
+  /* Navy: primary brand surface and headings */
+  --color-navy-950: #0a1628;
+  --color-navy-900: #101d33;
+  --color-navy-800: #172845;
+  --color-navy-700: #22355c;
+  --color-navy-600: #2f477a;
+
+  /* Blue: interactive and accent */
+  --color-blue-600: #1d4fc4;
+  --color-blue-500: #2f66e0;
+  --color-blue-400: #6390ee;
+  --color-blue-200: #b9cef8;
+  --color-blue-100: #e4ecfc;
+
+  /* Slate: neutral text and surfaces */
+  --color-slate-900: #111827;
+  --color-slate-700: #3b4454;
+  --color-slate-500: #6b7280;
+  --color-slate-300: #d1d5db;
+  --color-slate-100: #f1f4f8;
+  --color-slate-50: #f8fafc;
+
+  /* Amber: moderate signal */
+  --color-amber-600: #a9721c;
+  --color-amber-500: #d69a2d;
+  --color-amber-100: #faf1de;
+
+  /* Teal: low signal, stable, positive */
+  --color-teal-600: #0f7a6c;
+  --color-teal-500: #17977f;
+  --color-teal-100: #dff3ef;
+
+  /* Rust: elevated signal. Deliberately muted rather than alarm red */
+  --color-rust-600: #96412a;
+  --color-rust-500: #b5502f;
+  --color-rust-100: #f5e2da;
+
+  --color-white: #ffffff;
+
+  /*
+    Status colors. These are aliases onto the hues above, named by meaning
+    rather than hue, so a badge or tile can be restyled without a hunt
+    through every consumer. Every status still renders with a visible
+    text label. Color alone never carries the meaning.
+  */
+  --color-status-high-surface: var(--color-rust-100);
+  --color-status-high-text: var(--color-rust-600);
+  --color-status-moderate-surface: var(--color-amber-100);
+  --color-status-moderate-text: var(--color-amber-600);
+  --color-status-low-surface: var(--color-blue-100);
+  --color-status-low-text: var(--color-blue-600);
+  --color-status-positive-surface: var(--color-teal-100);
+  --color-status-positive-text: var(--color-teal-600);
+
+  /* Typography */
+  --font-sans: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+
+  /* Radius */
+  --radius-lg: 0.75rem;
+  --radius-md: 0.5rem;
+  --radius-sm: 0.25rem;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgba(16, 29, 51, 0.06), 0 8px 24px rgba(16, 29, 51, 0.08);
+  --shadow-panel: 0 20px 60px rgba(16, 29, 51, 0.18);
+}

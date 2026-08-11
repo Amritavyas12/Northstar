@@ -1,0 +1,32 @@
+{
+  "advisor": {
+    "advisor_id": "advisor_alex_morgan",
+    "display_name": "Alex Morgan",
+    "title": "Financial Advisor",
+    "firm_name": "Northstar Wealth"
+  },
+  "generated_at": "2026-06-30",
+  "seed_used": "northstar_practice_intelligence_v1",
+  "dataset_version": "1.0.0",
+  "total_households": 400,
+  "total_aum": 385276700,
+  "average_aum": 963191.75,
+  "cohort_counts": {
+    "approaching_retirement": 48,
+    "held_away_rollover": 30,
+    "elevated_asset_movement": 40,
+    "service_friction": 24,
+    "active_rmd": 32,
+    "healthy_engaged": 142,
+    "quiet_loyal": 60,
+    "new_relationship": 24
+  },
+  "segment_counts": {
+    "Affluent": 66,
+    "Established": 183,
+    "Emerging": 84,
+    "UltraHighNetWorth": 11,
+    "HighNetWorth": 56
+  },
+  "demo_scenario_count": 8
+}

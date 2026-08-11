@@ -1,0 +1,168 @@
+{
+  "disclaimer": "Simulated prototype monitoring metrics. These numbers are generated for demonstration and do not describe any measured production performance.",
+  "generated_at": "2026-06-30",
+  "models": [
+    {
+      "model_id": "assetMovementModel",
+      "model_label": "Asset Movement",
+      "model_version": "1.0.0",
+      "last_evaluated": "2026-06-30",
+      "simulated": true,
+      "precision": 0.701,
+      "recall": 0.666,
+      "auc": 0.865,
+      "calibration_score": 0.931,
+      "drift_status": "Stable",
+      "distribution": [
+        {
+          "band": "0 to 9",
+          "count": 358
+        },
+        {
+          "band": "10 to 19",
+          "count": 0
+        },
+        {
+          "band": "20 to 29",
+          "count": 0
+        },
+        {
+          "band": "30 to 39",
+          "count": 4
+        },
+        {
+          "band": "40 to 49",
+          "count": 7
+        },
+        {
+          "band": "50 to 59",
+          "count": 8
+        },
+        {
+          "band": "60 to 69",
+          "count": 13
+        },
+        {
+          "band": "70 to 79",
+          "count": 7
+        },
+        {
+          "band": "80 to 89",
+          "count": 3
+        },
+        {
+          "band": "90 to 100",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "model_id": "engagementPriorityModel",
+      "model_label": "Engagement Priority",
+      "model_version": "1.0.0",
+      "last_evaluated": "2026-06-30",
+      "simulated": true,
+      "precision": 0.706,
+      "recall": 0.616,
+      "auc": 0.823,
+      "calibration_score": 0.905,
+      "drift_status": "Watch",
+      "distribution": [
+        {
+          "band": "0 to 9",
+          "count": 174
+        },
+        {
+          "band": "10 to 19",
+          "count": 96
+        },
+        {
+          "band": "20 to 29",
+          "count": 74
+        },
+        {
+          "band": "30 to 39",
+          "count": 25
+        },
+        {
+          "band": "40 to 49",
+          "count": 9
+        },
+        {
+          "band": "50 to 59",
+          "count": 5
+        },
+        {
+          "band": "60 to 69",
+          "count": 8
+        },
+        {
+          "band": "70 to 79",
+          "count": 6
+        },
+        {
+          "band": "80 to 89",
+          "count": 3
+        },
+        {
+          "band": "90 to 100",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "model_id": "planningOpportunityModel",
+      "model_label": "Planning Opportunity",
+      "model_version": "1.0.0",
+      "last_evaluated": "2026-06-30",
+      "simulated": true,
+      "precision": 0.786,
+      "recall": 0.776,
+      "auc": 0.876,
+      "calibration_score": 0.944,
+      "drift_status": "Stable",
+      "distribution": [
+        {
+          "band": "0 to 9",
+          "count": 116
+        },
+        {
+          "band": "10 to 19",
+          "count": 86
+        },
+        {
+          "band": "20 to 29",
+          "count": 79
+        },
+        {
+          "band": "30 to 39",
+          "count": 38
+        },
+        {
+          "band": "40 to 49",
+          "count": 37
+        },
+        {
+          "band": "50 to 59",
+          "count": 33
+        },
+        {
+          "band": "60 to 69",
+          "count": 8
+        },
+        {
+          "band": "70 to 79",
+          "count": 2
+        },
+        {
+          "band": "80 to 89",
+          "count": 1
+        },
+        {
+          "band": "90 to 100",
+          "count": 0
+        }
+      ]
+    }
+  ]
+}
